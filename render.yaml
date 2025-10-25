@@ -1,0 +1,12 @@
+services:
+  - type: web
+    name: scientific-calculator
+    env: static
+    buildCommand: npm install
+    startCommand: npm start
+    plan: free
+    staticPublishPath: .
+    routes:
+      - type: rewrite
+        source: /*
+        destination: /calculator.html

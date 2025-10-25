@@ -1,0 +1,23 @@
+{
+  "name": "scientific-calculator",
+  "version": "1.0.0",
+  "description": "A modern scientific calculator with glassmorphism design",
+  "main": "calculator.html",
+  "scripts": {
+    "start": "npx serve -s . -l 3000",
+    "dev": "npx serve -s . -l 3000"
+  },
+  "keywords": [
+    "calculator",
+    "scientific",
+    "javascript",
+    "html",
+    "css",
+    "glassmorphism"
+  ],
+  "author": "kaushlendrakumargupta",
+  "license": "MIT",
+  "devDependencies": {
+    "serve": "^14.2.1"
+  }
+}
